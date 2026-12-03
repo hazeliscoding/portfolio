@@ -28,8 +28,8 @@ export const ossStats: OssStats = {
   "totalMergedPrs": 11,
   "totalOpenPrs": 8,
   "projectCount": 4,
-  "totalStars": 80440,
-  "updated": "2026-12-02",
+  "totalStars": 80641,
+  "updated": "2026-12-03",
   "listedRepos": [
     "AvaloniaUI/Avalonia",
     "BCUninstaller/Bulk-Crap-Uninstaller",
@@ -48,14 +48,14 @@ export const ossStats: OssStats = {
     {
       "repo": "BCUninstaller/Bulk-Crap-Uninstaller",
       "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/pulls?q=is%3Apr%20author%3Ahazeliscoding",
-      "stars": 22800,
+      "stars": 22900,
       "mergedPrs": 4,
       "openPrs": 0
     },
     {
       "repo": "storytold/pdfcraft",
       "url": "https://github.com/storytold/pdfcraft/pulls?q=is%3Apr%20author%3Ahazeliscoding",
-      "stars": 22300,
+      "stars": 22400,
       "mergedPrs": 3,
       "openPrs": 4
     },
@@ -69,7 +69,7 @@ export const ossStats: OssStats = {
     {
       "repo": "goatcorp/XIVLauncher.Core",
       "url": "https://github.com/goatcorp/XIVLauncher.Core/pulls?q=is%3Apr%20author%3Ahazeliscoding",
-      "stars": 240,
+      "stars": 241,
       "mergedPrs": 0,
       "openPrs": 1
     }
