@@ -28,8 +28,8 @@ export const ossStats: OssStats = {
   "totalMergedPrs": 11,
   "totalOpenPrs": 8,
   "projectCount": 4,
-  "totalStars": 81741,
-  "updated": "2026-12-15",
+  "totalStars": 82041,
+  "updated": "2026-12-16",
   "listedRepos": [
     "AvaloniaUI/Avalonia",
     "BCUninstaller/Bulk-Crap-Uninstaller",
@@ -46,18 +46,18 @@ export const ossStats: OssStats = {
       "openPrs": 2
     },
     {
-      "repo": "BCUninstaller/Bulk-Crap-Uninstaller",
-      "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/pulls?q=is%3Apr%20author%3Ahazeliscoding",
-      "stars": 23200,
-      "mergedPrs": 4,
-      "openPrs": 0
-    },
-    {
       "repo": "storytold/pdfcraft",
       "url": "https://github.com/storytold/pdfcraft/pulls?q=is%3Apr%20author%3Ahazeliscoding",
-      "stars": 23200,
+      "stars": 23400,
       "mergedPrs": 3,
       "openPrs": 4
+    },
+    {
+      "repo": "BCUninstaller/Bulk-Crap-Uninstaller",
+      "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/pulls?q=is%3Apr%20author%3Ahazeliscoding",
+      "stars": 23300,
+      "mergedPrs": 4,
+      "openPrs": 0
     },
     {
       "repo": "goatcorp/FFXIVQuickLauncher",
